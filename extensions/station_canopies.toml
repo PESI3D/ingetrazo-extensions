@@ -4,18 +4,18 @@ author = "Phillip Edwards (Eddy)"
 author_url = "https://github.com/eddy-99"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
-download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/03fafc646e17e39d640b5d16ac4f85aecd316cda/plugins/3D_Eddys/ed3d_station_canopies.py"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2c5aa699c9dec68fcaf8af7ef8a66005f40d39d2/plugins/3D_Eddys/ed3d_station_canopies.py"
 sha256 = "6b4945bef590c74303074495926e2a7dd48b6aa21921b5fa4aee31db88760f73"
 ingetrazo = "0.5.11"
 tags = ["architecture"]
 screenshot = "station_canopies.webp"
 
 [name]
-es = "Marquesinas de estación 3D"
-en = "3D Station Canopies"
-pt = "Coberturas de estação 3D"
+es = "Marquesinas 3D"
+en = "3D Canopies"
+pt = "Coberturas 3D"
 
 [summary]
-es = "Marquesinas de andén ferroviario (adosadas, de isla y en diente de sierra) sobre columnas de fundición o postes de madera, con lambrequines decorados."
-en = "Railway platform canopies (lean-to, island and ridge and furrow) on cast-iron columns or timber posts, with dagger, rounded or fleur valancing."
-pt = "Coberturas de plataforma ferroviária (encostadas, de ilha e em dente de serra) sobre colunas de ferro fundido ou postes de madeira, com sanefas decoradas."
+es = "Marquesinas, porches, refugios y quioscos para cualquier edificio (adosadas, de isla, en diente de sierra y de tejado campana) sobre columnas de fundición, dóricas, postes de madera o pilares de ladrillo, con lambrequines decorados."
+en = "Canopies, verandas, shelters and kiosks for any building (lean-to, umbrella, ridge and furrow and bell-cast) on cast-iron, Doric, timber or brick columns, with decorative valancing."
+pt = "Coberturas, alpendres, abrigos e quiosques para qualquer edifício (encostadas, de ilha, em dente de serra e com telhado em sino) sobre colunas de ferro fundido, dóricas, postes de madeira ou pilares de tijolo, com sanefas decoradas."
