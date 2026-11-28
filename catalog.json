@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-11-28T16:00Z",
+ "generated": "2026-11-28T16:05Z",
  "tags": [
   "analysis",
   "architecture",
@@ -2836,7 +2836,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/9662a377ede09b37c9e0627b29642fb374fc0838/plugins/3D_Eddys/ed3d_station_canopies.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/03fafc646e17e39d640b5d16ac4f85aecd316cda/plugins/3D_Eddys/ed3d_station_canopies.py",
    "sha256": "6b4945bef590c74303074495926e2a7dd48b6aa21921b5fa4aee31db88760f73",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -2856,7 +2856,7 @@
    "reviewed": false,
    "added_at": "2026-11-01T17:48Z",
    "updated_at": "2026-11-28T16:00Z",
-   "screenshot_sha": "77d4bd086d94725b",
+   "screenshot_sha": "a55c71e283f7f2aa",
    "thumb": "station_canopies.webp"
   },
   {
